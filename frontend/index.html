@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sentiment Analysis Studio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main class="app-shell">
+        <section class="hero-card">
+            <div class="hero-copy">
+                <p class="eyebrow">Sentiment Analysis Roadmap</p>
+                <h1>From CSV Dataset to Live Prediction</h1>
+                <p class="hero-text">
+                    This project now follows the full pipeline from your roadmap: dataset cleaning,
+                    text preprocessing, TF-IDF feature extraction, machine learning, API prediction,
+                    and a website interface for testing reviews in real time.
+                </p>
+                <div class="hero-examples">
+                    <span>"I love this product" -> Positive</span>
+                    <span>"This phone is terrible" -> Negative</span>
+                </div>
+            </div>
+
+            <div class="hero-metrics">
+                <div class="metric-card">
+                    <p class="metric-label">API Status</p>
+                    <p class="metric-value" id="apiStatus">Checking...</p>
+                </div>
+                <div class="metric-card">
+                    <p class="metric-label">Dataset Rows</p>
+                    <p class="metric-value" id="datasetRows">--</p>
+                </div>
+                <div class="metric-card">
+                    <p class="metric-label">CV Accuracy</p>
+                    <p class="metric-value" id="accuracyValue">--</p>
+                </div>
+                <div class="metric-card">
+                    <p class="metric-label">Last Trained</p>
+                    <p class="metric-value small" id="trainedAt">--</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="workspace-grid">
+            <section class="panel composer-panel">
+                <div class="panel-heading">
+                    <p class="eyebrow">Prediction Input</p>
+                    <h2>Test a Review</h2>
+                </div>
+
+                <label class="input-label" for="reviewInput">Enter review text</label>
+                <textarea id="reviewInput" rows="7" placeholder="Type something like: The battery life is excellent and the camera is sharp."></textarea>
+
+                <div class="sample-buttons">
+                    <button class="sample-button" data-sample="I love how fast and smooth this app feels.">Positive sample</button>
+                    <button class="sample-button" data-sample="The product stopped working after two days and support never replied.">Negative sample</button>
+                    <button class="sample-button" data-sample="The design is decent, but the performance is disappointing.">Mixed sample</button>
+                </div>
+
+                <div class="action-row">
+                    <button id="analyzeButton" class="primary-button">Analyze Sentiment</button>
+                    <button id="clearButton" class="ghost-button" type="button">Clear</button>
+                </div>
+
+                <p class="helper-text" id="formMessage">The page uses the FastAPI backend running at <code>http://127.0.0.1:8000</code> by default.</p>
+            </section>
+
+            <section class="panel result-panel">
+                <div class="panel-heading">
+                    <p class="eyebrow">Prediction Output</p>
+                    <h2>Model Result</h2>
+                </div>
+
+                <div id="emptyState" class="empty-state">
+                    Enter a review and click <strong>Analyze Sentiment</strong> to see the model prediction.
+                </div>
+
+                <div id="resultState" class="result-state" hidden>
+                    <div class="result-topline">
+                        <span id="predictionBadge" class="prediction-badge">Prediction</span>
+                        <p id="confidenceText" class="confidence-text"></p>
+                    </div>
+
+                    <h3 id="predictionLabel" class="prediction-label"></h3>
+                    <p id="advisoryText" class="advisory-text"></p>
+
+                    <div>
+                        <p class="section-label">Class probabilities</p>
+                        <div id="probabilityBars" class="probability-bars"></div>
+                    </div>
+
+                    <div>
+                        <p class="section-label">Processed text used by the model</p>
+                        <p id="processedText" class="processed-text"></p>
+                    </div>
+                </div>
+            </section>
+        </section>
+
+        <section class="roadmap-panel panel">
+            <div class="panel-heading">
+                <p class="eyebrow">Project Roadmap</p>
+                <h2>Implemented Pipeline</h2>
+            </div>
+            <div id="roadmapGrid" class="roadmap-grid"></div>
+        </section>
+    </main>
+
+    <script src="app.js"></script>
+</body>
+</html>

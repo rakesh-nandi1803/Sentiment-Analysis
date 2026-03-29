@@ -1,0 +1,43 @@
+{
+  "accuracy": 0.8229,
+  "accuracy_std": 0.1058,
+  "f1_macro": 0.8213,
+  "cross_validation": {
+    "folds": 5,
+    "accuracy_mean": 0.8229,
+    "accuracy_std": 0.1058,
+    "f1_macro_mean": 0.8213
+  },
+  "classification_report": {
+    "Negative": {
+      "precision": 0.8108108108108109,
+      "recall": 0.8333333333333334,
+      "f1-score": 0.821917808219178,
+      "support": 36.0
+    },
+    "Positive": {
+      "precision": 0.8285714285714286,
+      "recall": 0.8055555555555556,
+      "f1-score": 0.8169014084507042,
+      "support": 36.0
+    },
+    "accuracy": 0.8194444444444444,
+    "macro avg": {
+      "precision": 0.8196911196911197,
+      "recall": 0.8194444444444444,
+      "f1-score": 0.8194096083349411,
+      "support": 72.0
+    },
+    "weighted avg": {
+      "precision": 0.8196911196911196,
+      "recall": 0.8194444444444444,
+      "f1-score": 0.8194096083349411,
+      "support": 72.0
+    }
+  },
+  "class_distribution": {
+    "Positive": 36,
+    "Negative": 36
+  },
+  "note": "Metrics come from stratified cross-validation and are still limited by the small handcrafted dataset."
+}

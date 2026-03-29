@@ -1,0 +1,73 @@
+text,sentiment
+"I love this product, it works perfectly!",Positive
+"This phone is absolutely terrible. Do not buy.",Negative
+"Best purchase I have ever made.",Positive
+"I am very disappointed with the customer service.",Negative
+"The build quality is excellent and it feels premium.",Positive
+"It broke after just one day of use. Terrible.",Negative
+"Highly recommended! Five stars.",Positive
+"Waste of money, complete garbage.",Negative
+"The battery life is amazing and the camera is superb.",Positive
+"The screen has dead pixels right out of the box.",Negative
+"I am extremely happy with this software.",Positive
+"The app crashes every time I open it.",Negative
+"Fantastic experience, the interface is so clean.",Positive
+"It's so slow and laggy, almost impossible to use.",Negative
+"A wonderful upgrade from my previous model.",Positive
+"The worst customer support ever. They hung up on me.",Negative
+"Incredible value for the price.",Positive
+"I hate it. It's too complicated and annoying.",Negative
+"I literally use this every day and it never fails.",Positive
+"I love it.",Positive
+"This is so good.",Positive
+"Absolutely fantastic and easy to use.",Positive
+"The update made everything better.",Positive
+"Smooth performance and great battery.",Positive
+"Very happy with the purchase.",Positive
+"Works like a charm.",Positive
+"Superb quality and nice design.",Positive
+"Fast, reliable, and simple.",Positive
+"This made my day.",Positive
+"Great value and excellent support.",Positive
+"I'm impressed by how well it works.",Positive
+"Love the interface and the speed.",Positive
+"Setup was quick and painless.",Positive
+"Clean design and solid performance.",Positive
+"Everything feels polished and stable.",Positive
+"Good sound, good screen, good build.",Positive
+"This is exactly what I needed.",Positive
+"So far, this has been amazing.",Positive
+"Five stars from me.",Positive
+"The service was friendly and helpful.",Positive
+"I enjoy using this every single day.",Positive
+"Not bad at all.",Positive
+"Not too bad, actually pretty decent.",Positive
+"No problems so far.",Positive
+"I am not disappointed with this purchase.",Positive
+"I hate this.",Negative
+"I hate you.",Negative
+"This is so bad.",Negative
+"Absolutely awful and frustrating.",Negative
+"The update ruined everything.",Negative
+"Slow performance and weak battery.",Negative
+"Very unhappy with the purchase.",Negative
+"Does not work at all.",Negative
+"Poor quality and ugly design.",Negative
+"This made my day worse.",Negative
+"Terrible value and useless support.",Negative
+"I'm annoyed by how badly it works.",Negative
+"Hate the interface and the speed.",Negative
+"Setup was confusing and painful.",Negative
+"Messy design and unstable performance.",Negative
+"Everything feels buggy and broken.",Negative
+"Bad sound, bad screen, bad build.",Negative
+"This is not what I needed.",Negative
+"So far, this has been awful.",Negative
+"One star from me.",Negative
+"I regret buying this product.",Negative
+"The service was rude and unhelpful.",Negative
+"I am tired of using this broken app.",Negative
+"Not good at all.",Negative
+"Not worth the price.",Negative
+"Never buying this again.",Negative
+"I am not impressed with the quality.",Negative
