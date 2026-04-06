@@ -1,0 +1,15 @@
+{
+  "name": "sentiment-analysis-project",
+  "version": "1.0.0",
+  "private": true,
+  "description": "NPM task runner for the Sentiment Analysis FastAPI project and static frontend.",
+  "scripts": {
+    "dev": "node scripts/dev.js",
+    "install:python": "python -m pip install -r requirements.txt",
+    "train": "python train.py",
+    "api": "python -m uvicorn api:app --reload",
+    "frontend": "python -m http.server 5500 --directory frontend",
+    "start": "npm run frontend",
+    "check": "python -m py_compile train.py api.py"
+  }
+}
